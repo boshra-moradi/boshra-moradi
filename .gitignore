@@ -1,0 +1,36 @@
+# GROMACS output files
+*.xtc
+*.trr
+*.cpt
+*.edr
+*.log
+*.tpr
+*.xvg
+*.pdb
+*.psf
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+*.old
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Colab/Notebook
+*.ipynb
+
+# Large data
+output/
+results/
+trajectories/
+analysis/tmp/
+
+# System files
+.DS_Store
+Thumbs.db
